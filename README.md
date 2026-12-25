@@ -15,8 +15,9 @@
 <h2>About me</h2>
 
 Hello, I'm **Ahmed Gamal**, an Electronics and Communications Engineering student at Beni-Suef University (expected 2028),<br>
-focused on **Digital IC Design** and building practical foundations in **AI / Machine Learning**.
+interested in **Analog and Digital IC Design** and building practical foundations in **AI / Machine Learning**.
 
+**Analog IC Design & Device Physics (learning)**<br>
 **Digital IC Design & RTL**<br>
 **AI / Machine Learning (learning)**<br>
 **Linux & Network Administration**
@@ -25,6 +26,13 @@ focused on **Digital IC Design** and building practical foundations in **AI / Ma
 
 <h2>Technologies</h2>
 
+<h3>Analog IC Design</h3>
+
+![Cadence Virtuoso](https://img.shields.io/badge/Cadence%20Virtuoso-000000?style=flat)
+![MOSFET Characteristics](https://img.shields.io/badge/MOSFET%20Characteristics-000000?style=flat)
+![CS & Cascode Amplifiers](https://img.shields.io/badge/CS%20%26%20Cascode%20Amplifiers-000000?style=flat)
+![Low-Pass Filters](https://img.shields.io/badge/Low--Pass%20Filters-000000?style=flat)
+
 <h3>Digital IC Design & Hardware</h3>
 
 ![Verilog](https://img.shields.io/badge/Verilog-000000?style=flat)
@@ -32,7 +40,6 @@ focused on **Digital IC Design** and building practical foundations in **AI / Ma
 ![MIPS Assembly](https://img.shields.io/badge/MIPS%20Assembly-000000?style=flat)
 ![Quartus Prime](https://img.shields.io/badge/Quartus%20Prime-000000?style=flat)
 ![QuestaSim](https://img.shields.io/badge/QuestaSim-000000?style=flat)
-![Cadence Virtuoso](https://img.shields.io/badge/Cadence%20Virtuoso-000000?style=flat)
 
 <h3>AI / ML</h3>
 
@@ -63,6 +70,7 @@ focused on **Digital IC Design** and building practical foundations in **AI / Ma
 
 | Project | Description |
 |:---:|:---:|
+| Analog IC Design Labs | MOSFET characteristics, CS and cascode amplifiers, low-pass filter (Cadence Virtuoso) |
 | [UART-TX-Verilog](https://github.com/ahmed2025-wq/UART-TX-Verilog) | Parameterizable UART transmitter with FSM and FIFO |
 | [Full-Duplex UART](https://github.com/ahmed2025-wq/Full-Duplex-UART-SystemVerilog) | Design and verification in SystemVerilog |
 | 32-bit Single-Cycle MIPS Processor | Verilog, verified with a self-checking testbench |
